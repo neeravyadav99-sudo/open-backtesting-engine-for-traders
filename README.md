@@ -2,6 +2,20 @@
 
 Run a trading strategy on historical candles, inspect fills and compare parameter sets from a local browser or the command line. Start with the included moving-average crossover and synthetic bars. No market data account is needed for the example.
 
+## Project Impact & AI-Assisted Strategy Development
+
+A trader with little coding experience can describe an idea to an AI assistant and use this engine to check how the proposed rules behave. The assistant helps write and explain Pine Script. The engine runs supported code locally so you can inspect individual trades before risking money.
+
+For example, start with the [moving-average crossover](strategies/example-pine.pine) and ask your assistant:
+
+> Explain when this strategy enters and exits. Then change only the fast average from 10 bars to 15. Why might that reduce frequent trades in a sideways market, and when might it delay an entry?
+
+1. Review the change and run the [Pine analysis command](#try-the-cli) on both versions. Check that the engine supports the features used.
+2. Test both versions on the same historical candles with identical fees and slippage. Find the first trade where they differ. Did the slower signal avoid a loss or miss a gain?
+3. Compare trade count, net profit and maximum drawdown on a separate period you kept out of development. Keep the rules fixed during this check.
+
+The goal is to catch costly assumptions early. A promising backtest can still lose money in live trading.
+
 ## Quick start
 
 Use Node.js 24 and npm. Run these commands from a terminal.
