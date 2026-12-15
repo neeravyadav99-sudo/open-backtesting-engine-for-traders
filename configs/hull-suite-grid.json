@@ -1,0 +1,5 @@
+{
+  "modeSwitch": ["Hma", "Ehma", "Thma"],
+  "length": [34, 55, 89, 144, 180, 200],
+  "direction": ["long", "all", "short"]
+}

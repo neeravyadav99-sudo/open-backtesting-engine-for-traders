@@ -1,0 +1,15 @@
+{
+  "hmaLen": [50, 72, 89],
+  "zLen": [34, 50, 72],
+  "maxAbsZ": [1.8, 2.2, 2.6],
+  "offsetMult": [0.8, 1.0, 1.2],
+  "signalGap": [5, 8, 12],
+  "dmiLength": [10, 14],
+  "dmiSmoothing": [14, 21],
+  "minAdx": [8, 10, 14],
+  "regimeEmaLen": [50, 89, 100],
+  "stopAtr": [2.2, 2.6, 3.0],
+  "trailAfterR": [2.5, 3.0, 3.5],
+  "trailAtr": [1.8, 2.0, 2.5],
+  "maxHoldBars": [180, 240, 320]
+}

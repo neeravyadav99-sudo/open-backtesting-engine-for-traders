@@ -1,0 +1,7 @@
+{
+  "length": [10, 14, 21],
+  "buyBelow": [25, 30, 35],
+  "sellAbove": [55, 60, 70],
+  "stopPct": [2, 3, 4],
+  "takePct": [3, 5, 7]
+}

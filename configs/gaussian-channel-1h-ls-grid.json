@@ -1,0 +1,23 @@
+{
+  "poles": [3, 4],
+  "samplingPeriod": [24, 48, 72],
+  "trMult": [0.9, 1.2, 1.6],
+  "modeLag": [true],
+  "modeFast": [true, false],
+  "entryBandBufferAtr": [0, 0.15],
+  "slopeLookback": [1, 2],
+  "breakoutLookback": [6, 10],
+  "triggerMode": ["band_or_breakout", "band"],
+  "useAdxFilter": [true],
+  "minAdx": [8, 12],
+  "atrLength": [14],
+  "minAtrPct": [0.2],
+  "stopAtr": [1.0, 1.3],
+  "breakEvenR": [0.75],
+  "trailAfterR": [1.1],
+  "trailAtr": [1.5, 2.0],
+  "maxHoldBars": [24, 36],
+  "cooldownBars": [2],
+  "channelExit": [true],
+  "useHtfFilter": [false, true]
+}

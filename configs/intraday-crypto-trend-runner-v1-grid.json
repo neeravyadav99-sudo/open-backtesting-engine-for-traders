@@ -1,0 +1,15 @@
+{
+  "fastEmaLen": [8, 13],
+  "slowEmaLen": [34, 55],
+  "hmaLen": [34],
+  "breakoutLookback": [8, 12],
+  "minAdx": [10, 14],
+  "stopAtr": [1.1, 1.35],
+  "trailAtr": [1.6, 2.0],
+  "breakEvenR": [0.8],
+  "trailAfterR": [1.15],
+  "maxHoldBars": [24, 36],
+  "cooldownBars": [2],
+  "triggerMode": ["either", "breakout_or_turn"],
+  "useHtfFilter": [false, true]
+}

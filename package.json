@@ -1,0 +1,23 @@
+{
+  "name": "open-backtesting-engine-for-traders",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node src/server.mjs",
+    "serve": "node src/cli.mjs serve",
+    "backtest": "node src/cli.mjs backtest",
+    "optimize": "node src/cli.mjs optimize",
+    "analyze-pine": "node src/cli.mjs analyze-pine",
+    "pine:helpers": "node src/cli.mjs pine-helpers",
+    "test:engine": "node src/runtime/pineCapabilityScanner.test.mjs && node src/runtime/backtest.regression.mjs",
+    "test:server": "node src/server.regression.mjs",
+    "test:fetch-chart-data": "node scripts/fetch-chart-data.regression.mjs",
+    "test": "npm run test:engine && npm run test:server && npm run test:fetch-chart-data"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  },
+  "license": "MIT"
+}
